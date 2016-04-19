@@ -6,4 +6,5 @@ Go Docker on top rpi : http://olivier.barais.fr/blog/posts/2016.03.24/GODocker_o
 
 Découpage vidéo Linux :
 http://www.commentcamarche.net/faq/953-linux-decouper-un-fichier-en-plusieurs-parties
+
 http://unix.stackexchange.com/questions/22585/split-video-file-into-pieces-with-ffmpeg
