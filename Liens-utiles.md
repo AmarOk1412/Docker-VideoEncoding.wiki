@@ -8,3 +8,6 @@ Découpage vidéo Linux :
 http://www.commentcamarche.net/faq/953-linux-decouper-un-fichier-en-plusieurs-parties
 
 http://unix.stackexchange.com/questions/22585/split-video-file-into-pieces-with-ffmpeg
+
+Concatenation vidéo : 
+http://unix.stackexchange.com/questions/116035/interactively-concatenate-video-files
