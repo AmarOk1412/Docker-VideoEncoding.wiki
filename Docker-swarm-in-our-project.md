@@ -23,4 +23,4 @@ For example:
 Error response from daemon: Container /h3 is not ready, add to blocked
 ```
 
-Note: in the third example, _h3_ will be launched as soon as _hopeful_hypatia_ finish his job. So you can define a workflow, add the dependency (with `-e waitfor:container==`) and launch all the containers at the same time).
+Note: in the third example, _h3_ will be launched as soon as _hopeful_hypatia_ finish his job. So, you can define a work flow, add the dependency (with `-e waitfor:container==`) and launch all of the containers at the same time).
